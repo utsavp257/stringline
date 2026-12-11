@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T20:34:13-05:00",
+ "generated_at": "2026-12-10T23:29:39-05:00",
  "axis": {
   "first_minute": 360,
   "last_minute": 1435,
   "top_minutes": 90
  },
- "data_through": "2026-12-08",
+ "data_through": "2026-12-09",
  "data_from": "2021-09-01",
  "segment": {
   "from": "34 St-Herald Sq",
@@ -112,12 +112,12 @@
    "id": "fall-2026",
    "label": "Fall 2026",
    "note": "September through December",
-   "n_days": 71,
+   "n_days": 72,
    "n_days_reduced": 6,
-   "n_runs": 9306,
+   "n_runs": 9454,
    "n_runs_rejected": 81,
    "first": "2026-09-01",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "overall": {
     "p10": 33,
     "p25": 36,
@@ -130,12 +130,12 @@
    "id": "all",
    "label": "All terms",
    "note": "every September-December on record",
-   "n_days": 532,
+   "n_days": 533,
    "n_days_reduced": 37,
-   "n_runs": 69270,
+   "n_runs": 69418,
    "n_runs_rejected": 594,
    "first": "2021-09-01",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "overall": {
     "p10": 33,
     "p25": 36,
