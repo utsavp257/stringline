@@ -1,7 +1,7 @@
 {
- "days_used": 501,
+ "days_used": 524,
  "first": "2021-09-01",
- "last": "2026-12-31",
+ "last": "2027-12-31",
  "blocks": [
   {
    "id": "early",
@@ -38,7 +38,7 @@
    "kmh": 21.0,
    "kmh_slow_tenth": 18.5,
    "end_to_end_minutes": 90,
-   "runs": 86369
+   "runs": 89835
   },
   {
    "route": "6",
@@ -48,7 +48,7 @@
    "kmh": 22.5,
    "kmh_slow_tenth": 20.0,
    "end_to_end_minutes": 62,
-   "runs": 225809
+   "runs": 236409
   },
   {
    "route": "R",
@@ -58,7 +58,7 @@
    "kmh": 22.5,
    "kmh_slow_tenth": 20.5,
    "end_to_end_minutes": 89,
-   "runs": 140424
+   "runs": 146657
   },
   {
    "route": "2",
@@ -68,7 +68,7 @@
    "kmh": 23.0,
    "kmh_slow_tenth": 21.0,
    "end_to_end_minutes": 103,
-   "runs": 165295
+   "runs": 172782
   },
   {
    "route": "J",
@@ -78,7 +78,7 @@
    "kmh": 23.0,
    "kmh_slow_tenth": 21.0,
    "end_to_end_minutes": 54,
-   "runs": 140573
+   "runs": 146721
   },
   {
    "route": "M",
@@ -88,7 +88,7 @@
    "kmh": 23.0,
    "kmh_slow_tenth": 20.5,
    "end_to_end_minutes": 74,
-   "runs": 137910
+   "runs": 144376
   },
   {
    "route": "1",
@@ -98,7 +98,7 @@
    "kmh": 24.0,
    "kmh_slow_tenth": 22.0,
    "end_to_end_minutes": 58,
-   "runs": 228903
+   "runs": 239625
   },
   {
    "route": "3",
@@ -108,7 +108,7 @@
    "kmh": 24.0,
    "kmh_slow_tenth": 22.0,
    "end_to_end_minutes": 70,
-   "runs": 139947
+   "runs": 146309
   },
   {
    "route": "Z",
@@ -118,7 +118,7 @@
    "kmh": 24.0,
    "kmh_slow_tenth": 22.0,
    "end_to_end_minutes": 52,
-   "runs": 5607
+   "runs": 5855
   },
   {
    "route": "7",
@@ -128,7 +128,7 @@
    "kmh": 24.5,
    "kmh_slow_tenth": 21.5,
    "end_to_end_minutes": 39,
-   "runs": 252608
+   "runs": 264203
   },
   {
    "route": "C",
@@ -138,7 +138,7 @@
    "kmh": 25.0,
    "kmh_slow_tenth": 23.0,
    "end_to_end_minutes": 69,
-   "runs": 103863
+   "runs": 108568
   },
   {
    "route": "D",
@@ -148,7 +148,7 @@
    "kmh": 25.0,
    "kmh_slow_tenth": 22.5,
    "end_to_end_minutes": 94,
-   "runs": 175555
+   "runs": 184225
   },
   {
    "route": "L",
@@ -158,7 +158,7 @@
    "kmh": 25.0,
    "kmh_slow_tenth": 21.5,
    "end_to_end_minutes": 38,
-   "runs": 228305
+   "runs": 240739
   },
   {
    "route": "Q",
@@ -168,7 +168,7 @@
    "kmh": 25.0,
    "kmh_slow_tenth": 22.0,
    "end_to_end_minutes": 67,
-   "runs": 158934
+   "runs": 165761
   },
   {
    "route": "N",
@@ -178,7 +178,7 @@
    "kmh": 25.5,
    "kmh_slow_tenth": 21.5,
    "end_to_end_minutes": 78,
-   "runs": 138281
+   "runs": 144337
   },
   {
    "route": "B",
@@ -188,7 +188,7 @@
    "kmh": 26.0,
    "kmh_slow_tenth": 23.0,
    "end_to_end_minutes": 86,
-   "runs": 97473
+   "runs": 101907
   },
   {
    "route": "F",
@@ -198,7 +198,7 @@
    "kmh": 26.0,
    "kmh_slow_tenth": 22.5,
    "end_to_end_minutes": 97,
-   "runs": 188136
+   "runs": 196352
   },
   {
    "route": "5",
@@ -208,7 +208,7 @@
    "kmh": 26.5,
    "kmh_slow_tenth": 23.0,
    "end_to_end_minutes": 90,
-   "runs": 158263
+   "runs": 165625
   },
   {
    "route": "G",
@@ -218,7 +218,7 @@
    "kmh": 26.5,
    "kmh_slow_tenth": 23.5,
    "end_to_end_minutes": 36,
-   "runs": 150867
+   "runs": 157606
   },
   {
    "route": "4",
@@ -228,17 +228,7 @@
    "kmh": 27.0,
    "kmh_slow_tenth": 22.5,
    "end_to_end_minutes": 80,
-   "runs": 205179
-  },
-  {
-   "route": "E",
-   "long_name": "8 Avenue Local",
-   "km": 24.55,
-   "stations": 32,
-   "kmh": 29.0,
-   "kmh_slow_tenth": 22.5,
-   "end_to_end_minutes": 51,
-   "runs": 197465
+   "runs": 213633
   },
   {
    "route": "A",
@@ -248,7 +238,17 @@
    "kmh": 29.5,
    "kmh_slow_tenth": 25.0,
    "end_to_end_minutes": 102,
-   "runs": 173317
+   "runs": 181006
+  },
+  {
+   "route": "E",
+   "long_name": "8 Avenue Local",
+   "km": 24.55,
+   "stations": 32,
+   "kmh": 29.5,
+   "kmh_slow_tenth": 22.5,
+   "end_to_end_minutes": 50,
+   "runs": 206178
   }
  ]
 }
